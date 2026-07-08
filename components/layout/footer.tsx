@@ -20,12 +20,12 @@ export default function Footer() {
             <div className="mt-5 flex flex-wrap gap-4 text-sm text-muted-foreground">
               <div className="flex items-center gap-2">
                 <Mail className="h-4 w-4 text-primary" />
-                <span>correo@ejemplo.com</span>
+                <span>migred111@gmail.com</span>
               </div>
 
               <div className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-accent" />
-                <span>+57 317 175 3777</span>
+                <span>+57 305 307 6032</span>
               </div>
 
               <div className="flex items-center gap-2">
