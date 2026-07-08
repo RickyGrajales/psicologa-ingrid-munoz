@@ -1,7 +1,7 @@
 import { MessageCircle } from "lucide-react";
 
 export default function WhatsAppButton() {
-  const whatsappNumber = "573171753777";
+  const whatsappNumber = "57 305 307 6032";
 
   const message =
     "Hola Ingrid, me gustaría recibir información sobre tus servicios profesionales.";
