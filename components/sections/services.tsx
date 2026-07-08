@@ -57,7 +57,7 @@ export default function Services() {
   return (
     <section
       id="servicios"
-      className="relative overflow-hidden bg-gradient-to-b from-secondary/10 via-background to-background py-24"
+      className="relative overflow-hidden bg-linear-to-b from-secondary/10 via-background to-background py-24"
     >
       {/* Decoración */}
       <div className="absolute left-0 top-20 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
@@ -79,7 +79,7 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="relative mt-20 grid gap-10 lg:grid-cols-2">
+        <div className="relative mt-16 grid gap-10 lg:grid-cols-2">
           {/* EMPRESAS */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -87,8 +87,8 @@ export default function Services() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="mb-8 inline-flex rounded-full bg-accent/15 px-5 py-3">
-              <h3 className="text-xl font-bold text-accent">
+           <div className="mb-8 inline-flex rounded-full bg-accent/15 px-6 py-4 shadow-md">
+              <h3 className="text-2x1 font-bold text-accent">
                 Empresas
               </h3>
             </div>
@@ -100,10 +100,11 @@ export default function Services() {
                 return (
                   <div
                     key={service.title}
-                    className="group rounded-3xl border border-accent/20 bg-white/80 p-8 shadow-sm backdrop-blur-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+                    className="group relative rounded-3xl border border-accent/20 bg-white/70 p-8 shadow-lg shadow-primary/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:bg-white hover:shadow-2xl hover:shadow-primary/10"
                   >
-                    <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-accent/10">
-                      <Icon className="h-8 w-8 text-accent" />
+                    <div className="absolute inset-x-0 top-0 h-1 rounded-t-3xl bg-linear-to-r from-primary via-accent to-secondary" />
+                    <div className="flex h-72 w-72 items-center justify-center rounded-2xl bg-linear-to-br from-accent/15 to-accent/5">
+                      <Icon className="h-16 w-16 text-accent" />
                     </div>
 
                     <h4 className="mt-5 text-xl font-semibold text-foreground">
@@ -129,8 +130,8 @@ export default function Services() {
               delay: 0.2,
             }}
           >
-            <div className="mb-8 inline-flex rounded-full bg-secondary/20 px-5 py-3">
-              <h3 className="text-xl font-bold text-secondary">
+            <div className="mb-8 inline-flex rounded-full bg-secondary/20 px-6 py-4 shadow-md">
+              <h3 className="text-2x1 font-bold text-secondary">
                 Atención Particular
               </h3>
             </div>
@@ -142,10 +143,11 @@ export default function Services() {
                 return (
                   <div
                     key={service.title}
-                    className="group rounded-3xl border border-secondary/20 bg-white/80 p-8 shadow-sm backdrop-blur-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
-                  >
-                    <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-secondary/10">
-                      <Icon className="h-8 w-8 text-secondary" />
+                    className="group relative rounded-3xl border border-secondary/20 bg-white/70 p-8 shadow-lg shadow-primary/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:bg-white hover:shadow-2xl hover:shadow-primary/10"
+                    >
+                    <div className="absolute inset-x-0 top-0 h-1 rounded-t-3xl bg-linear-to-r from-primary via-accent to-secondary" />
+                    <div className="flex h-68 w-68 items-center justify-center rounded-2xl bg-linear-to-br from-secondary/15 to-secondary/5">
+                      <Icon className="h-16 w-16 text-secondary" />
                     </div>
 
                     <h4 className="mt-5 text-xl font-semibold text-foreground">
