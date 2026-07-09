@@ -1,4 +1,5 @@
 import Container from "../ui/container";
+import Link from "next/link";
 import {
   Mail,
   Phone,
@@ -9,7 +10,7 @@ import {
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t border-primary/10 bg-gradient-to-b from-background via-primary/5 to-background">
+    <footer className="relative overflow-hidden border-t border-primary/10 bg-linear-to-b from-background via-primary/5 to-background">
 
       {/* Decoración */}
       <div className="absolute left-0 top-0 h-72 w-72 rounded-full bg-primary/10 blur-[120px]" />
@@ -26,7 +27,7 @@ export default function Footer() {
 
               <div className="inline-flex items-center gap-3">
 
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-accent text-xl font-bold text-white shadow-lg shadow-primary/20">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-linear-to-br from-primary to-accent text-xl font-bold text-white shadow-lg shadow-primary/20">
                   I
                 </div>
 
@@ -135,6 +136,22 @@ export default function Footer() {
 
           </div>
 
+           <div className="flex gap-6 text-sm">
+              <Link
+                href="/politica-de-privacidad"
+                className="text-muted-foreground hover:text-primary"
+              >
+                Política de Privacidad
+              </Link>
+
+              <Link
+                href="/terminos-y-condiciones"
+                className="text-muted-foreground hover:text-primary"
+              >
+                Términos y Condiciones
+              </Link>
+            </div>
+
           {/* Línea inferior */}
 
           <div className="mt-14 flex flex-col items-center justify-between gap-6 border-t border-primary/10 pt-8 text-center md:flex-row">
@@ -146,6 +163,7 @@ export default function Footer() {
               </p>
 
             </div>
+
 
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
 

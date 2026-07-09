@@ -174,6 +174,46 @@ export default function Contact() {
                   value={new Date().toLocaleString("es-CO")}
                 />
 
+                <div className="space-y-4 text-sm text-muted-foreground">
+  <label className="flex items-start gap-3">
+    <input
+      type="checkbox"
+      required
+      className="mt-1 h-4 w-4 rounded border-border"
+    />
+
+    <span>
+      Autorizo el tratamiento de mis datos personales de acuerdo con la{" "}
+      <a
+        href="/politica-de-privacidad"
+        target="_blank"
+        className="font-medium text-primary underline"
+      >
+        Política de Privacidad
+      </a>.
+    </span>
+  </label>
+
+  <label className="flex items-start gap-3">
+    <input
+      type="checkbox"
+      required
+      className="mt-1 h-4 w-4 rounded border-border"
+    />
+
+    <span>
+      He leído y acepto los{" "}
+      <a
+        href="/terminos-y-condiciones"
+        target="_blank"
+        className="font-medium text-primary underline"
+      >
+        Términos y Condiciones
+      </a>.
+    </span>
+  </label>
+</div>
+
                 <button
                   type="submit"
                   disabled={loading}
