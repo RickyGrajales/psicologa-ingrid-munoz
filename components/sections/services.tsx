@@ -70,7 +70,7 @@ export default function Services() {
           </span>
 
           <h2 className="mt-6 text-4xl font-bold text-foreground lg:text-5xl">
-            Soluciones para empresas y personas
+            Servicios diseñados para fortalecer el bienestar de personas y organizaciones
           </h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg text-muted-foreground">
@@ -88,7 +88,7 @@ export default function Services() {
             transition={{ duration: 0.6 }}
           >
            <div className="mb-8 inline-flex rounded-full bg-accent/15 px-6 py-4 shadow-md">
-              <h3 className="text-2x1 font-bold text-accent">
+              <h3 className="text-2xl font-bold text-accent">
                 Empresas
               </h3>
             </div>
@@ -103,8 +103,8 @@ export default function Services() {
                     className="group relative rounded-3xl border border-accent/20 bg-white/70 p-8 shadow-lg shadow-primary/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:bg-white hover:shadow-2xl hover:shadow-primary/10"
                   >
                     <div className="absolute inset-x-0 top-0 h-1 rounded-t-3xl bg-linear-to-r from-primary via-accent to-secondary" />
-                    <div className="flex h-72 w-72 items-center justify-center rounded-2xl bg-linear-to-br from-accent/15 to-accent/5">
-                      <Icon className="h-16 w-16 text-accent" />
+                    <div className="flex h-18 w-18 items-center justify-center rounded-2xl bg-linear-to-br from-accent/15 to-accent/5">
+                      <Icon className="h-9 w-9 text-accent" />
                     </div>
 
                     <h4 className="mt-5 text-xl font-semibold text-foreground">
@@ -131,7 +131,7 @@ export default function Services() {
             }}
           >
             <div className="mb-8 inline-flex rounded-full bg-secondary/20 px-6 py-4 shadow-md">
-              <h3 className="text-2x1 font-bold text-secondary">
+              <h3 className="text-2xl font-bold text-secondary">
                 Atención Particular
               </h3>
             </div>
@@ -143,11 +143,11 @@ export default function Services() {
                 return (
                   <div
                     key={service.title}
-                    className="group relative rounded-3xl border border-secondary/20 bg-white/70 p-8 shadow-lg shadow-primary/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:bg-white hover:shadow-2xl hover:shadow-primary/10"
+                    className="group relative rounded-3xl border border-secondary/20 bg-white/70 p-8 shadow-lg shadow-primary/5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:bg-white hover:scale-[1.02] hover:shadow-2xl hover:shadow-primary/15"
                     >
                     <div className="absolute inset-x-0 top-0 h-1 rounded-t-3xl bg-linear-to-r from-primary via-accent to-secondary" />
-                    <div className="flex h-68 w-68 items-center justify-center rounded-2xl bg-linear-to-br from-secondary/15 to-secondary/5">
-                      <Icon className="h-16 w-16 text-secondary" />
+                    <div className="flex h-18 w-18 items-center justify-center rounded-2xl bg-linear-to-br from-secondary/15 to-secondary/5">
+                      <Icon className="h-9 w-9 text-secondary" />
                     </div>
 
                     <h4 className="mt-5 text-xl font-semibold text-foreground">

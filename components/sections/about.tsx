@@ -35,7 +35,7 @@ export default function About() {
   return (
     <section
       id="sobre-mi"
-      className="relative overflow-hidden bg-gradient-to-b from-background via-primary/5 to-background py-24"
+      className="relative overflow-hidden bg-linear-to-b from-background via-primary/5 to-background py-24"
     >
       {/* Elementos decorativos */}
       <div className="absolute top-20 right-0 h-72 w-72 rounded-full bg-primary/18 blur-3xl" />
@@ -110,9 +110,9 @@ export default function About() {
                   className="group rounded-3xl border border-primary/15 bg-white/75 p-8 shadow-lg shadow-primary/5 backdrop-blur-md transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:bg-white hover:shadow-2xl hover:shadow-primary/10"
                 >
                   <div
-                    className={`flex h-72 w-72 items-center justify-center rounded-2xl ${item.bg}`}
+                    className={`flex h-18 w-18 items-center justify-center rounded-2xl ${item.bg}`}
                   >
-                    <Icon className={`h-18 w-18 ${item.color}`} />
+                    <Icon className={`h-9 w-9 ${item.color}`} />
                   </div>
 
                   <h3 className="mt-6 text-xl font-semibold text-foreground">
